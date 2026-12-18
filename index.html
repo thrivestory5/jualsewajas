@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#141311">
+  <meta name="description" content="Sartoria Valen — Rumah jahit mewah & penyewaan jas eksklusif di Jakarta dan Milan. Koleksi Tuxedo, Double-Breasted, Three-Piece, dan Linen Resort.">
+  <title>SARTORIA VALEN — Bespoke Tailoring &amp; Luxury Suit Rental</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <!-- Top Minimal Bar -->
+  <header class="top-bar" id="topBar">
+    <a href="#" class="brand-mark" aria-label="Sartoria Valen Beranda">
+      <span class="brand-name">Sartoria Valen</span>
+      <span class="brand-est">Milano · Jakarta</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Navigasi Utama">
+      <a href="#koleksi">Koleksi</a>
+      <a href="#black-tie">Black-Tie</a>
+      <a href="#layanan">Beli &amp; Sewa</a>
+      <a href="#fitting-atelier" data-open-fitting>Private Fitting</a>
+    </nav>
+
+    <div class="top-actions">
+      <button type="button" class="icon-btn" id="headerBagBtn" aria-label="Buka Tas &amp; Reservasi">
+        <span>Tas</span>
+        <span class="bag-count" id="headerBagCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Full-Bleed Editorial Hero (100dvh Mobile-First) -->
+    <section class="hero" aria-label="Koleksi Utama">
+      <div class="hero-media">
+        <img
+          src="public/images/hero-suit.jpg"
+          alt="Pria mengenakan jas double-breasted wol Super 150s abu-abu arang di dalam atelier arsitektural"
+          width="900"
+          height="1200"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow caps-label">Autumn / Winter Atelier — Milano &amp; Jakarta</p>
+        <h1 class="hero-title">Arsitektur Jahitan. Untuk Momen Terbaik.</h1>
+        <p class="hero-subtitle">
+          Miliki setelan bespoke wol Italia atau sewa tuksedo black-tie berstandar galeri dengan layanan fitting privat dan pengantaran khusus.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#koleksi" class="btn-primary">Jelajahi Koleksi</a>
+          <button type="button" class="btn-ghost-light" id="heroRentCta">Mode Sewa Eksklusif</button>
+        </div>
+
+        <dl class="hero-meta-strip">
+          <div class="hero-meta-item">
+            <dt>Material</dt>
+            <dd>Super 150s Wool</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt>Konstruksi</dt>
+            <dd>Full-Canvas</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt>Layanan</dt>
+            <dd>Beli &amp; Sewa</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Sticky Dual-Mode (Beli / Sewa) & Category Filter Bar -->
+    <div class="mode-bar" id="modeBar">
+      <div class="container mode-bar-inner">
+        <div class="mode-segmented" role="tablist" aria-label="Pilih Layanan">
+          <button
+            type="button"
+            role="tab"
+            class="mode-btn is-active"
+            data-mode="buy"
+            aria-selected="true"
+          >
+            Beli / Miliki
+          </button>
+          <button
+            type="button"
+            role="tab"
+            class="mode-btn"
+            data-mode="rent"
+            aria-selected="false"
+          >
+            Sewa Eksklusif
+          </button>
+        </div>
+
+        <div class="category-strip" id="categoryStrip" role="tablist" aria-label="Filter Tipe Jas">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Editorial Catalog Section -->
+    <section class="catalog-section" id="koleksi">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="caps-label" style="color: var(--brass); margin-bottom: 6px;">Kurasi Siluet</p>
+            <h2 class="section-title" id="catalogHeading">Koleksi Kepemilikan &amp; Bespoke</h2>
+          </div>
+          <p class="section-note" id="catalogNote">
+            Setiap setelan dibuat dari wol Biella &amp; Como dengan penyesuaian ukuran gratis di atelier kami.
+          </p>
+        </div>
+
+        <div class="suit-grid" id="suitGrid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Obsidian Contrast Band — Black-Tie & Rental Guarantee -->
+    <section class="blacktie-band" id="black-tie">
+      <div class="container">
+        <div class="blacktie-header reveal">
+          <p class="caps-label blacktie-eyebrow">The Black-Tie Atelier</p>
+          <h2 class="section-title">Presisi Malam Gala &amp; Pernikahan</h2>
+          <p class="section-note" style="color: var(--ink-on-dark-muted);">
+            Geser untuk melihat detail siluet malam kami—dirancang untuk tampil berwibawa di bawah cahaya resepsi maupun lensa kamera.
+          </p>
+        </div>
+
+        <div class="snap-lookbook" aria-label="Galeri Black-Tie">
+          <article class="lookbook-slide">
+            <div class="lookbook-slide-img">
+              <img src="public/images/suit-tuxedo.jpg" alt="Notte Romana Black Barathea Tuxedo" width="600" height="800" loading="lazy">
+            </div>
+            <p class="caps-label" style="color: var(--brass-light);">Look 01 · Peak Lapel</p>
+            <h3 class="suit-name" style="color: var(--ink-on-dark); margin-top: 4px;">Notte Romana Tuxedo</h3>
+          </article>
+
+          <article class="lookbook-slide">
+            <div class="lookbook-slide-img">
+              <img src="public/images/suit-emerald-velvet.jpg" alt="Smeraldo Velvet Dinner Jacket" width="600" height="800" loading="lazy">
+            </div>
+            <p class="caps-label" style="color: var(--brass-light);">Look 02 · Shawl Collar</p>
+            <h3 class="suit-name" style="color: var(--ink-on-dark); margin-top: 4px;">Smeraldo Velvet Jacket</h3>
+          </article>
+
+          <article class="lookbook-slide">
+            <div class="lookbook-slide-img">
+              <img src="public/images/suit-three-piece.jpg" alt="Savile Oxford Three-Piece" width="600" height="800" loading="lazy">
+            </div>
+            <p class="caps-label" style="color: var(--brass-light);">Look 03 · Three-Piece</p>
+            <h3 class="suit-name" style="color: var(--ink-on-dark); margin-top: 4px;">Savile Oxford Three-Piece</h3>
+          </article>
+        </div>
+
+        <div class="guarantee-grid reveal">
+          <div class="guarantee-step">
+            <div class="step-num tabular">01</div>
+            <h3 class="step-title">Fitting Presisi Privat</h3>
+            <p class="step-desc">Sesi pengukuran 30 menit bersama master tailor kami di Senopati atau kunjungan ke rumah agar jatuhnya bahu dan panjang celana pas sempurna.</p>
+          </div>
+          <div class="guarantee-step">
+            <div class="step-num tabular">02</div>
+            <h3 class="step-title">Sterilisasi Ozon &amp; Steam</h3>
+            <p class="step-desc">Setiap jas sewaan melewati proses dry-cleaning ramah serat wol dan perawatan uap bertekanan sebelum diserahkan dalam garment bag kedap debu.</p>
+          </div>
+          <div class="guarantee-step">
+            <div class="step-num tabular">03</div>
+            <h3 class="step-title">Jaminan Tepat Waktu</h3>
+            <p class="step-desc">Pengantaran H-1 dan penjemputan kembali oleh kurir khusus kami di area Jabodetabek tanpa biaya tambahan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buy vs. Rent Architectural Comparison -->
+    <section class="comparison-section" id="layanan">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="caps-label" style="color: var(--brass); margin-bottom: 6px;">Dua Cara Menikmati Karya Kami</p>
+            <h2 class="section-title">Miliki Selamanya atau Sewa untuk Momen Spesifik</h2>
+          </div>
+        </div>
+
+        <div class="comparison-grid reveal">
+          <div class="comparison-col">
+            <p class="caps-label" style="color: var(--brass);">01 · Kepemilikan</p>
+            <h3 class="suit-name" style="font-size: 2rem; margin-top: 6px;">Bespoke &amp; Ready-to-Wear</h3>
+            <p class="section-note" style="margin-top: 8px;">Untuk investasi lemari jangka panjang, eksekutif, dan pengantin pria yang menginginkan potongan personal.</p>
+            <ul class="comparison-list">
+              <li>Konstruksi full-canvas yang membentuk kontur tubuh pemakai seiring waktu</li>
+              <li>Gratis bordir inisial nama pada lapisan dalam jas</li>
+              <li>Layanan alterasi seumur hidup di seluruh atelier Sartoria Valen</li>
+              <li>Pilihan kain eksklusif Vitale Barberis, Loro Piana, &amp; Dormeuil</li>
+            </ul>
+          </div>
+
+          <div class="comparison-col">
+            <p class="caps-label" style="color: var(--brass);">02 · Penyewaan</p>
+            <h3 class="suit-name" style="font-size: 2rem; margin-top: 6px;">Sewa Eksklusif 3 &amp; 7 Hari</h3>
+            <p class="section-note" style="margin-top: 8px;">Solusi tanpa kompromi kualitas untuk tamu VIP, gala dinner, wisuda, maupun rombongan groomsmen.</p>
+            <ul class="comparison-list">
+              <li>Penyesuaian panjang lengan &amp; keliman celana sementara tanpa merusak kain</li>
+              <li>Sudah termasuk dry-cleaning &amp; perawatan pasca-acara</li>
+              <li>Opsi paket lengkap dengan kemeja, dasi kupu-kupu, &amp; pocket square</li>
+              <li>Deposit jaminan dikembalikan penuh dalam 1×24 jam setelah pengembalian</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Private Fitting CTA -->
+        <div class="atelier-cta reveal" id="fitting-atelier">
+          <div>
+            <p class="caps-label" style="color: var(--brass); margin-bottom: 6px;">Atelier Senopati · Jakarta Selatan</p>
+            <h2 class="section-title" style="font-size: clamp(1.5rem, 3.5vw, 2.25rem);">Jadwalkan Sesi Private Fitting Anda</h2>
+          </div>
+          <button type="button" class="btn-primary btn-primary-dark" data-open-fitting>
+            Reservasi Jadwal Fitting
+          </button>
+        </div>
+
+        <footer class="site-footer">
+          <span>&copy; 2026 Sartoria Valen. Seluruh hak cipta dilindungi.</span>
+          <span>Jl. Senopati No. 48, Kebayoran Baru · Buka Setiap Hari 10.00–20.00 WIB</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Floating Thumb-Dock -->
+  <nav class="mobile-dock" aria-label="Navigasi Cepat Mobile">
+    <a href="#koleksi" class="dock-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="9"/><rect x="3" y="15" width="7" height="6"/><rect x="14" y="15" width="7" height="6"/></svg>
+      <span>Koleksi</span>
+    </a>
+    <button type="button" class="dock-btn is-accent" id="dockModeToggle">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 16V4m0 0L3 8m4-4l4 4M17 8v12m0 0l4-4m-4 4l-4-4"/></svg>
+      <span id="dockModeLabel">Mode: Beli</span>
+    </button>
+    <button type="button" class="dock-btn" data-open-fitting>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <span>Fitting</span>
+    </button>
+    <button type="button" class="dock-btn" id="dockBagBtn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+      <span>Tas (<span id="dockBagCount" class="tabular">0</span>)</span>
+    </button>
+  </nav>
+
+  <!-- Backdrop -->
+  <div class="sheet-backdrop" id="sheetBackdrop" aria-hidden="true"></div>
+
+  <!-- Suit Detail & Configurator Bottom-Sheet -->
+  <aside class="sheet" id="detailSheet" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-header">
+      <span class="caps-label" style="color: var(--brass);">Konfigurasi Setelan</span>
+      <button type="button" class="sheet-close" data-close-sheet aria-label="Tutup">&times;</button>
+    </div>
+    <div id="detailBody"></div>
+  </aside>
+
+  <!-- Bag & Concierge Checkout Bottom-Sheet -->
+  <aside class="sheet" id="bagSheet" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden>
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-header">
+      <h2 class="caps-label" id="bagTitle" style="color: var(--brass);">Tas &amp; Reservasi Anda</h2>
+      <button type="button" class="sheet-close" data-close-sheet aria-label="Tutup">&times;</button>
+    </div>
+    <div id="bagBody"></div>
+  </aside>
+
+  <!-- Private Fitting Appointment Sheet -->
+  <aside class="sheet" id="fittingSheet" role="dialog" aria-modal="true" aria-labelledby="fittingTitle" hidden>
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-header">
+      <h2 class="caps-label" id="fittingTitle" style="color: var(--brass);">Reservasi Private Fitting</h2>
+      <button type="button" class="sheet-close" data-close-sheet aria-label="Tutup">&times;</button>
+    </div>
+    <form id="fittingForm">
+      <p style="font-size: var(--text-sm); color: var(--ink-secondary); margin-bottom: 18px;">
+        Konsultasikan kebutuhan jas Anda bersama master tailor kami. Tersedia di Atelier Senopati atau kunjungan pribadi ke rumah/kantor Anda.
+      </p>
+      <div class="option-group">
+        <label class="option-label" for="fitName">Nama Lengkap</label>
+        <input class="input-field" id="fitName" name="name" type="text" autocomplete="name" placeholder="Nama Anda…" required>
+      </div>
+      <div class="option-group">
+        <label class="option-label" for="fitPhone">Nomor WhatsApp</label>
+        <input class="input-field" id="fitPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0812-xxxx-xxxx…" required>
+      </div>
+      <div class="option-group">
+        <label class="option-label" for="fitLocation">Lokasi Sesi</label>
+        <select class="input-field" id="fitLocation" name="location">
+          <option value="Atelier Senopati, Jakarta">Atelier Senopati, Jakarta Selatan</option>
+          <option value="Home Visit (Jabodetabek)">Home / Office Visit (Jabodetabek)</option>
+          <option value="Konsultasi Video Virtual">Konsultasi Video Virtual</option>
+        </select>
+      </div>
+      <div class="option-group">
+        <label class="option-label" for="fitDate">Tanggal Pilihan</label>
+        <input class="input-field" id="fitDate" name="date" type="date" required>
+      </div>
+      <button type="submit" class="btn-primary btn-primary-dark" style="width: 100%;">
+        Konfirmasi Jadwal Fitting
+      </button>
+    </form>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

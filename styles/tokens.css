@@ -1,0 +1,81 @@
+/* ==========================================================================
+   SARTORIA VALEN — Design Tokens
+   Reference Lock: Architectural Quiet-Luxury Atelier
+   ========================================================================== */
+
+:root {
+  /* Palette — Warm Stone-Linen & Obsidian */
+  --bg: #F6F4EF;
+  --bg-elevated: #ECE9E2;
+  --surface: #FFFFFF;
+  --surface-dark: #141311;
+  --surface-dark-elevated: #1F1E1B;
+
+  /* Ink */
+  --ink: #0E0E0E;
+  --ink-secondary: rgba(14, 14, 14, 0.68);
+  --ink-tertiary: rgba(14, 14, 14, 0.46);
+  --ink-on-dark: #F6F4EF;
+  --ink-on-dark-muted: rgba(246, 244, 239, 0.68);
+  --ink-on-dark-subtle: rgba(246, 244, 239, 0.45);
+
+  /* Accent — Burnished Antique Brass (strictly for active states, hairlines, badges) */
+  --brass: #9A7B4F;
+  --brass-light: #B8986B;
+  --brass-tint: rgba(154, 123, 79, 0.10);
+
+  /* Hairline Borders */
+  --border: rgba(14, 14, 14, 0.12);
+  --border-strong: rgba(14, 14, 14, 0.24);
+  --border-dark: rgba(246, 244, 239, 0.14);
+
+  /* Semantic */
+  --success: #1F6E4A;
+  --danger: #A63A3A;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Type Scale (Fluid Mobile-First) */
+  --text-xs: 0.6875rem;   /* 11px */
+  --text-sm: 0.8125rem;   /* 13px */
+  --text-base: 0.9375rem; /* 15px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.5rem;      /* 24px */
+  --text-2xl: clamp(1.85rem, 4.5vw, 2.75rem);
+  --text-hero: clamp(2.55rem, 9vw, 5.25rem);
+
+  /* Tracking */
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.02em;
+  --tracking-caps: 0.12em;
+
+  /* Spacing Rhythm */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 48px;
+  --space-xl: 80px;
+  --space-2xl: 120px;
+
+  /* Radii (Architectural Sharpness) */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --duration-fast: 140ms;
+  --duration-default: 240ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.0, 0.0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0.0, 0.2, 1);
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layout */
+  --container-max: 1360px;
+  --gutter: clamp(16px, 4vw, 48px);
+  --header-height: 64px;
+}
